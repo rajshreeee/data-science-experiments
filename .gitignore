@@ -1,0 +1,45 @@
+# OS-specific junk
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+ehthumbs.db
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environments
+.env
+.venv
+venv/
+ENV/
+env/
+*.env
+
+# VSCode / IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs / outputs
+*.log
+*.out
+*.tmp
+
+# Data (optional – keep if large or sensitive)
+data/
+*.csv
+*.json
+*.parquet
+*.xlsx
